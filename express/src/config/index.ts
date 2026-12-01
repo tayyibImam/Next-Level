@@ -9,6 +9,7 @@ dotenv.config({
 const config = {
     port : process.env.PORT,
     connection_string : process.env.DATABASE_URL as string,
+    SECRETE_KEY : process.env.SECRETE_KEY as string,
 
 }
 
